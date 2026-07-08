@@ -20,6 +20,8 @@ npm test
 npm run build
 ```
 
+For release preparation, follow `docs/release-checklist.md` before tagging or deploying.
+
 ## Contribution Notes
 
 - Keep mock mode clear in docs and API behavior.

@@ -29,6 +29,10 @@ npm test
 npm run test:watch
 ```
 
+## Maintainer Docs
+
+- [Release checklist](docs/release-checklist.md)
+
 ## API Endpoints
 
 - `GET /health`
